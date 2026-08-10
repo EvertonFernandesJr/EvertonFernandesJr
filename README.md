@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working the development of mobile apps using react native and helping companies process data and automate tadks with python<br><br>Im also learnibg postresSQL and refining my react knowledge
+I'm currently working the development of mobile apps using react native and helping companies process data and automate tasks with python<br><br>Im also learning postresSQL and refining my react knowledge
 
 
 # 💻 Tech Stack:
